@@ -2,7 +2,7 @@
 
 **Users** \
 [Basics](./Basics) \
-[Collection](./Modify-collection)\
+[Library](./Modify-collection)\
 [Filtering](./Filtering)\
 [Training](./Training)
 
