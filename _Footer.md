@@ -1,1 +1,1 @@
-Kanji volabulary wiki [home](https://github.com/gabrielasuchopar/kanji-vocabulary/wiki)
+Kanji volabulary wiki - [home](https://github.com/gabrielasuchopar/kanji-vocabulary/wiki)
