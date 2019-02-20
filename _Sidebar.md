@@ -1,6 +1,5 @@
-**Users**
-[Basics](https://github.com/gabrielasuchopar/kanji-vocabulary/wiki/Basics)
-
+**Users** \
+[Basics](https://github.com/gabrielasuchopar/kanji-vocabulary/wiki/Basics) \
 [Modify collection](https://github.com/gabrielasuchopar/kanji-vocabulary/wiki/Modify-collection)
 
 [Filtering](https://github.com/gabrielasuchopar/kanji-vocabulary/wiki/Filtering)
