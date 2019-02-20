@@ -9,5 +9,5 @@
 **Developers**\
 [Qt](./Qt)\
 [Architecture](./Architecture)\
-[Page descriptions](./Page-descriptions)\
+[Page descriptions](./Pages)\
 [Technologies](./Technologies)
