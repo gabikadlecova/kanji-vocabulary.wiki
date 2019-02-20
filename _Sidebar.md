@@ -1,4 +1,4 @@
-### [Kanji vocabulary](/)
+### [Kanji vocabulary](.)
 
 **Users** \
 [Basics](./Basics) \
