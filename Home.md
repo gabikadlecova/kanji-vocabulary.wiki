@@ -18,7 +18,7 @@ The application is written in C++ using Qt.
 
 * Qt
 * Architecture
-* Pages
+* Page descriptions
 * Technologies
 
 ## Installation
