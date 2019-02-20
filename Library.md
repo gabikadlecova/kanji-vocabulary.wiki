@@ -13,3 +13,8 @@ The detail page shows all information of the kanji compound. Aside from lexical 
 ![Edit](./images/edit.png)
 
 The edit page enables the user to change kanji reading or meaning. The kanji characters cannot be changed, a new compound needs to be added. The reason is that the training data wouldn't make much sense if the whole word could be changed.
+
+## Add page
+![Add](./images/add.png)
+
+The add page is opened from the list page. It enables to add a new word to the library. The kanji compound must be unique, there cannot be two words with exactly the same kanji characters. The new compound can be first trained after one day.
