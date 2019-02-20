@@ -1,4 +1,4 @@
-### List of kanji compounds
+# List of kanji compounds
 
 ![Kanji list](./images/list.png)
 
