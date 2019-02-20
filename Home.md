@@ -18,7 +18,7 @@ The application is written in C++ using Qt.
 
 * [Qt](./Qt)
 * [Architecture](./Architecture)
-* [Page descriptions](./Page-descriptions)
+* [Page descriptions](./Pages)
 * [Technologies](./Technologies)
 
 ## Installation
