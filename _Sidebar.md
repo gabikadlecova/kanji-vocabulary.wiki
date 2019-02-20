@@ -1,4 +1,4 @@
-### [Kanji vocabulary](https://github.com/gabrielasuchopar/kanji-vocabulary/wiki/)
+### [Kanji vocabulary](.)
 
 **Users** \
 [Basics](./Basics) \
