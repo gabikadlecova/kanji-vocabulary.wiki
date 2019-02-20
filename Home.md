@@ -6,7 +6,7 @@ Kanji vocabulary was inspired by the Android app 'Kanji renshuu', which is unfor
 Unlike the original app, which had a database of possible kanji characters, Kanji vocabulary works as a personal dictionary. As it works with compounds, the database would have to be very large, with the risk of some particular words missing. This simplistic format should be ideal for beginners and for those who learn Japanese as a hobby.
 
 ## Users
-In this sections the usage of the application is described.
+In this section the usage of the application is described.
 
 * [Basics](https://github.com/gabrielasuchopar/kanji-vocabulary/wiki/Basics)
 * [Modify collection](https://github.com/gabrielasuchopar/kanji-vocabulary/wiki/Modify-collection)
