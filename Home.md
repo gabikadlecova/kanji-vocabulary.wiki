@@ -9,7 +9,7 @@ Unlike the original app, which had a database of possible kanji characters, Kanj
 In this section the usage of the application is described.
 
 * [Basics](./Basics)
-* [Library](./Modify-collection)
+* [Library](./Library)
 * [Filtering](./Filtering)
 * [Training](./Training)
 
