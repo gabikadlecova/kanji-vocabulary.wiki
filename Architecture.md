@@ -14,3 +14,11 @@ The MainWidget contains two parts - the page stack and a menu. The menu is there
 
 ## Other pages
 The other pages contain present an elaborate layout with some more specific QWidgets. These are connected to the private slots of its parent page Widget. The main purpose of the pages is to display content, interact with the user and forward requests to the MainWidget.
+
+## Filtering
+The filter dialog is invoked from the KanjiListWidget. It collects user input and forwards it to the MainWidget via signals. The result data is then included in a signal emitted from MainWidget and can be handled by KanjiListWidget (to update its contents).
+
+## Training
+During a training session, kanji compound level and timestamp is updated according to user responses. The data is not submitted until the user chooses to exit the training and to save or until they will have repeated all compounds.
+
+If the user submits a positive answer, the level doubles, otherwise it halves. It is always in the interval [1;32]. By changing level, the timestamp is updated to std::chrono::system_clock::now().
