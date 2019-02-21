@@ -21,4 +21,4 @@ Details of the implementation are described here. The application has been devel
 * [Architecture](./Architecture) - dependencies between Widgets
 
 ## Installation
-Kanji vocabulary is available for Win64.
+Kanji vocabulary is available for Windows 64-bit.
