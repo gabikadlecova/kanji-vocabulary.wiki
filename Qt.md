@@ -19,3 +19,5 @@ The design can be either created graphically using Qt Designer, or declaratively
 
 ## Memory management
 The Qt library uses a specific method of memory management. The Qt objects are in a parent-child relationship, where the parent is responsible for the deletion of all child objects. Such relationship is usually set in the constructor or via methods like ```addWidget(QWidget *)``` (usually members of a layout widget and of some wrapper-like widgets).
+
+As this approach is 
