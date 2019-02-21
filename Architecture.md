@@ -24,6 +24,9 @@ KanjiListWidget contains a QListView with a custom model. KanjiListModel inherit
 ## Filtering
 The filter dialog is invoked from the KanjiListWidget. It collects user input and forwards it to the MainWidget via signals. The result data is then included in a signal emitted from MainWidget and can be handled by KanjiListWidget (to update its contents).
 
+## Detail, edit, add
+These pages are made of QLabels and/or QLineEdits. Values of these Widgets are updated through signals emitted from the KanjiListWidget. If the user submits any data, the change is reflected by emitting a signal which is handled in MainWidget.
+
 ## Training
 During a training session, kanji compound level and timestamp is updated according to user responses. The data is not submitted until the user chooses to exit the training and to save or until they will have repeated all compounds.
 
