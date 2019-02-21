@@ -12,7 +12,7 @@ To take advantage of this mechanism, an class must inherit from QObject or from 
 
 More concretely, a slot is a normal member function with the ability of being able to connect to signals. It can be public or private and even be declared as virtual. Sometimes it is convenient to use a lambda function instead of a simple member method. A signal is used as ```emit signal(args);```, which fires the signal and executes connected slots one by one.
 
-To connect a signal and a slot, they must have exactly the same signature. A signal can have multiple handlers and a slot can be triggered by multiple signals.
+To connect a signal and a slot, both of them must have exactly the same signature. A signal can have multiple handlers and a slot can be triggered by multiple signals.
 
 ## Design
 
