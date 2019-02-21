@@ -1,4 +1,4 @@
-Kanji vocabulary is a personal dictionary of Japanese words. The application enables users to maintain their own dictionary of kanji compounds. It also provides a flashcard-based training system, which takes advantage of the [spacing effect](https://fs.blog/2018/12/spacing-effect/).
+Kanji vocabulary is a personal dictionary of Japanese words written in C++ using Qt. The application enables users to maintain their own dictionary of kanji compounds. It also provides a flashcard-based training system, which takes advantage of the [spacing effect](https://fs.blog/2018/12/spacing-effect/).
 
 ## Motivation
 Kanji vocabulary was inspired by the Android app 'Kanji renshuu', which is unfortunately not officially available anymore. The application introduced the flashcard spacing training, which proved very effective for me. However, it supported only single kanji characters and as I progressed in my studies, it became insufficient. Therefore, Kanji vocabulary has been developed as to support kanji compounds.
@@ -14,7 +14,7 @@ In this section the usage of the application is described.
 * [Training](./Training) - remember the compounds
 
 ## Developers
-The application is written in C++ using Qt.
+Details of the implementation are described here.
 
 * [Qt](./Qt) - important features used in this app
 * [Writing and reading data](./Writing-and-reading-data) - saving and loading the app state
