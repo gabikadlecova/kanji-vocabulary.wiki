@@ -7,4 +7,4 @@ The text file contents are kanji compound data, one compound per line. Each row 
 
 ``` kanji characters; reading; meaning; timestamp; level ```
 
-Where
+Where the first three values are strings, timestamp is time_t and level is a 32-bit unsigned integer.
