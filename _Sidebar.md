@@ -12,6 +12,6 @@
 [Architecture](./Architecture)
 ***
 
-** App **
+**App**\
 [Upcoming features](./Upcoming-features)
 
