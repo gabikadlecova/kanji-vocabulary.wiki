@@ -8,7 +8,11 @@ I used Qt Widgets in my projects, as the application was a semestral project for
 ## Signals and slots
 [Signals and slots](https://doc.qt.io/qt-5/signalsandslots.html) mechanism is a technique of communication between objects. Signals are used to notify other objects if a change occurs, whereas slots are used as handlers of signals.
 
-To take advantage of this mechanism, an class must inherit from QObject or from some of its subclasses. Then, a set of signals and public/private slots can be declared. Other QObjects can then connect the signals to their own slots to handle a particular event. An example would be the ```QPushButton::clicked```
+To take advantage of this mechanism, an class must inherit from QObject or from some of its subclasses. Then, a set of signals and public/private slots can be declared. Other QObjects can then connect the signals to their own slots to handle a particular event. An example would be the ```QPushButton::clicked``` signal, which can be connected to a custom handler.
+
+More concretely, a slot is a normal member function with the ability of being able to connect to signals. It can be public or private and even be declared as virtual. Sometimes it is convenient to use a lambda function instead of a simple member method. A signal is used as ```emit signal(args);``` in the source code, which fires the signal and executes connected slots one by one.
+
+To connect a signal and a slot, they must have exactly the same signature. A signal can have multiple handlers and a slot can be triggered by multiple signals.
 
 ## Design
 
