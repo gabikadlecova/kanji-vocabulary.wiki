@@ -8,17 +8,17 @@ Unlike the original app, which had a database of possible kanji characters, Kanj
 ## Users
 In this section the usage of the application is described.
 
-* [Basics](./Basics)
-* [Library](./Library)
-* [Filtering](./Filtering)
-* [Training](./Training)
+* [Basics](./Basics) - short description of the app
+* [Library](./Library) - work with the list of compounds
+* [Filtering](./Filtering) - filter the list
+* [Training](./Training) - remember the compounds
 
 ## Developers
 The application is written in C++ using Qt.
 
-* [Qt](./Qt)
-* [Writing and reading data](./Writing-and-reading-data)
-* [Architecture](./Architecture)
+* [Qt](./Qt) - important features used in this app
+* [Writing and reading data](./Writing-and-reading-data) - saving and loading the app state
+* [Architecture](./Architecture) - dependencies between Widgets
 
 ## Installation
 Kanji vocabulary will be soon made available for Win64.
