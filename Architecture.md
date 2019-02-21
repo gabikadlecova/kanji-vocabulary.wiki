@@ -12,7 +12,7 @@ Pages are placed in a page stack. Whenever a page should be opened, the precedin
 ## Menu
 The MainWidget contains two parts - the page stack and a menu. The menu is therefore shown for all widgets displayed on top of the stack, unless explicitly hidden. It can be temporarily replaced with a custom menu if a page signalizes so.
 
-## Other pages
+# Other pages
 The other pages contain present an elaborate layout with some more specific QWidgets. These are connected to the private slots of its parent page Widget. The main purpose of the pages is to display content, interact with the user and forward requests to the MainWidget.
 
 ## Filtering
