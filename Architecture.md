@@ -27,4 +27,4 @@ The filter dialog is invoked from the KanjiListWidget. It collects user input an
 ## Training
 During a training session, kanji compound level and timestamp is updated according to user responses. The data is not submitted until the user chooses to exit the training and to save or until they will have repeated all compounds.
 
-If the user submits a positive answer, the level doubles, otherwise it halves. It is always in the interval [1;32]. By changing level, the timestamp is updated ```to std::chrono::system_clock::now()```.
+If the user submits a positive answer, the level doubles, otherwise it halves. It is always in the interval [1;32]. By changing level, the timestamp is updated to ```std::chrono::system_clock::now()```.
