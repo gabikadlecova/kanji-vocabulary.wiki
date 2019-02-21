@@ -1,4 +1,3 @@
-## Training
 ![Not flipped](./images/train.png) ![Flipped](./images/flip.png) 
 
 The training process consists of flipping and repeating flashcards.
