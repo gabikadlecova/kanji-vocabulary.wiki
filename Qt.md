@@ -15,5 +15,6 @@ More concretely, a slot is a normal member function with the ability of being ab
 To connect a signal and a slot, both of them must have exactly the same signature. A signal can have multiple handlers and a slot can be triggered by multiple signals.
 
 ## Design
+The design can be either created graphically using Qt Designer, or declaratively with C++ code. I used the second method as it enables to put all design changes in one place close to the connects and business logic. It also provides some advanced methods which are not available in the designer.
 
 ## Memory management
