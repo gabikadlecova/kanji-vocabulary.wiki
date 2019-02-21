@@ -2,6 +2,7 @@
 * reset repetition date
 * displayed level on train page
 * improved saving and loading
+* neater design
 * other preferences
 
 ## For developers
