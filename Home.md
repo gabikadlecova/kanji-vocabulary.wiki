@@ -19,7 +19,6 @@ The application is written in C++ using Qt.
 * [Qt](./Qt)
 * [Architecture](./Architecture)
 * [Page descriptions](./Pages)
-* [Technologies](./Technologies)
 
 ## Installation
 Kanji vocabulary will be soon made available for Win64.
