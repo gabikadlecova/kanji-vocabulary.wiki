@@ -18,3 +18,4 @@ To connect a signal and a slot, both of them must have exactly the same signatur
 The design can be either created graphically using Qt Designer, or declaratively with C++ code. I used the second method as it enables to put all design changes in one place close to the connects and business logic. It also provides some advanced methods which are not available in the designer.
 
 ## Memory management
+The Qt library uses a specific method of memory management. The Qt objects are in a parent-child relationship, where the parent is responsible for the deletion of all child objects. Such relationship is usually set in the constructor or via methods like ```addWidget(QWidget *)``` (usually members of a layout widget and of some wrapper-like widgets).
