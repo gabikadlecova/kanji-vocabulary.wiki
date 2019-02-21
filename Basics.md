@@ -3,7 +3,7 @@
 
 The title screen contains three buttons.
 ### Kanji list
-Opens the library of kanji compounds. It displays all compounds which were added to the library and provides different means of modification, which are described in the section ['Modify collection'](./Modify-collection).
+Opens the library of kanji compounds. It displays all compounds which were added to the library and provides different means of modification, which are described in the section ['Library'](./Library).
 
 ### Train
 Starts a training session. Kanji compounds, which are eligible for the training, are consecutively shown as flashcards. The user provides a feedback on whether they recognized the word.
