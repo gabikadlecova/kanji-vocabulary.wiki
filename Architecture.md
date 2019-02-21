@@ -1,1 +1,16 @@
 ![Architecture](./images/arch.png)
+
+This diagram shows logical dependencies between the Widgets. Although some pages are shown to be accessible through button clicked signals, only the MainPage changes the current page.
+
+The CRUD operations and filtering are performed solely by sending requests from the MainPage to a kanji library (or in case of save and load to LibManip). If a different page needs to perform such operation, it must signalize the request to MainWidget.
+
+MainWidget also contains all business logic, it takes care of connecting signals and slots of the other Widgets and initializes them properly.
+
+## Page change
+Pages are placed in a page stack. Whenever a page should be opened, the preceding page must emit a signal which will be handled in MainWidget. There, page stack id is modified and the page is shown. MainWidget also handles "go back" and "home" features.
+
+## Menu
+The MainWidget contains two parts - the page stack and a menu. The menu is therefore shown for all widgets displayed on top of the stack, unless explicitly hidden. It can be temporarily replaced with a custom menu if a page signalizes so.
+
+## Other pages
+The other pages contain generally an elaborate layout of other Widgets, which are also connected together. Their main purpose is to display content, interact with the user and forward requests to the MainWidget.
