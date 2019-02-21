@@ -16,7 +16,7 @@ The MainWidget contains two parts - the page stack and a menu. The menu is there
 The other pages present an elaborate layout with some more specific QWidgets. These are connected to the private slots of its parent page Widget. The main purpose of the pages is to display content, interact with the user and forward requests to the MainWidget.
 
 ## Home page
-The home page provides buttons which link to other pages as well as buttons which can trigger custom methods. The first kind is achieved through addWidget method, which also adds the page to the page stack. The second kind is achieved through adding the initialized button through addButton method.
+The home page provides buttons which link to other pages as well as buttons which can trigger custom methods. The first kind is achieved through ```addWidget``` method, which also adds the page to the page stack. The second kind is achieved through adding the initialized button through ```addButton``` method.
 
 ## Kanji list
 KanjiListWidget contains a QListView with a custom model. KanjiListModel inherits from QAbstractListModel and serves as a wrapper around a vector of kanji compounds. By selecting items of the QListView, kanji compounds can be directly accessed. By selecting an item, a DetailPage is signalized to be opened and its contents are updated via a signal with the selected compound data.
