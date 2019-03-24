@@ -9,6 +9,7 @@ Unlike the original app, which had a database of possible kanji characters, Kanj
 In this section the usage of the application is described.
 
 * [Basics](./Basics) - short description of the app
+* [Settings](./Settings) - change app settings
 * [Library](./Library) - work with the list of compounds
 * [Filtering](./Filtering) - filter the list
 * [Training](./Training) - remember the compounds
@@ -19,6 +20,7 @@ Details of the implementation are described here. The application has been devel
 * [Qt](./Qt) - important features used in this app
 * [Writing and reading data](./Writing-and-reading-data) - saving and loading the app state
 * [Architecture](./Architecture) - dependencies between Widgets
+* [Configuration](./Configuration) - changing app parameters
 
 ## Installation
 Kanji vocabulary is available for Windows 64-bit.
