@@ -4,8 +4,8 @@ The settings are loaded on app startup from the file 'kanji.config', which must 
 The settings format is:
 
 `
-file name
-kanji per repetition (int)
-maximum level
+file name\
+kanji per repetition (int)\
+maximum level\
 multiplier
 `
