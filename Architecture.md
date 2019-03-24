@@ -30,4 +30,7 @@ These pages are made of QLabels and/or QLineEdits. Values of these Widgets are u
 ## Training
 During a training session, kanji compound level and timestamp is updated according to user responses. The data is not submitted until the user chooses to exit the training and to save or until they will have repeated all compounds.
 
-If the user submits a positive answer, the level doubles, otherwise it halves. It is always in the interval [1;32]. By changing level, the timestamp is updated to ```std::chrono::system_clock::now()```.
+If the user submits a positive answer, the level doubles, otherwise it is set to 1. It is always in the interval [1; max_level]. By changing level, the timestamp is updated to ```std::chrono::system_clock::now()```.
+
+## Settings
+Settings can be changed in the SettingsDialog. If the user saves the settings, it is saved to a default config file or to a user specified path. If the user saves the settings to a custom location, they can load it later to the app.
