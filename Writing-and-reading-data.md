@@ -1,4 +1,4 @@
-File IO methods are declared in the header 'KanjiData.h'. Streams required by those methods are created in 'iolib.h', precisely by an instance of the QObject class LibManip. The class provides interface between user (by providing message boxes and file dialogs) and data. It also sets up the locale.
+File IO methods are declared in the header KanjiData.h. Streams required by those methods are created in 'iolib.h', precisely by an instance of the QObject class LibManip. The class provides interface between user (by providing message boxes and file dialogs) and data. It also sets up the locale.
 
 The default path of the input file can be set in the [config file](./Configuration).
 
