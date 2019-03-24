@@ -1,4 +1,4 @@
-![Architecture](./images/arch.png?)
+![Architecture](./images/arch.png)
 
 This diagram shows logical dependencies between the Widgets. Although some pages are shown to be accessible through button clicked signals, only the MainPage changes the current page.
 
