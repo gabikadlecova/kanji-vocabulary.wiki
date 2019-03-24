@@ -14,11 +14,11 @@ In this section the usage of the application is described.
 * [Training](./Training) - remember the compounds
 
 ## Developers
-Details of the implementation are described here.
+Details of the implementation are described here. The application has been developed in C++ using Qt 5.12.0 and compiled with the MSVC2017 compiler.
 
 * [Qt](./Qt) - important features used in this app
 * [Writing and reading data](./Writing-and-reading-data) - saving and loading the app state
 * [Architecture](./Architecture) - dependencies between Widgets
 
 ## Installation
-Kanji vocabulary will be soon made available for Win64.
+Kanji vocabulary is available for Windows 64-bit.
