@@ -3,7 +3,7 @@ The settings are loaded on app startup from the file 'kanji.config', which must 
 ## Format
 The settings format is (NL stands for newline):
 
-`file name NL
-kanji per repetition NL
-maximum level NL
-multiplier NL`
+`file name _NL_
+kanji per repetition _NL_
+maximum level _NL_
+multiplier _NL_`
